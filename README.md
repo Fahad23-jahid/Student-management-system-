@@ -1,16 +1,35 @@
-# React + Vite
+# Study Desk
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight student task manager for keeping coursework in view. Add an assignment or study reminder, mark it done when it is finished, and use the filters to focus on what still needs attention.
 
-Currently, two official plugins are available:
+## Live demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[Add your live link here](https://bright-souffle-b58ef1.netlify.app/)**
 
-## React Compiler
+Replace `YOUR_LIVE_LINK` with the URL from your deployment.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## What it does
 
-## Expanding the ESLint configuration
+- Add and remove tasks
+- Mark tasks complete or move them back to in progress
+- See task totals and completion progress at a glance
+- Filter the list by all, to-do, or completed tasks
+- Use the layout on desktop or a smaller screen
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tasks are kept in the current page session; refreshing the page clears the list.
+
+## Run it locally
+
+You'll need Node.js and npm installed.
+
+1. Run `npm install` in the project folder.
+2. Start the development server with `npm run dev`.
+3. Open the local URL printed by Vite in your terminal.
+
+## Build
+
+Run `npm run build` to create the production bundle. Use `npm run preview` to serve that build locally.
+
+## Built with
+
+React, Vite, and plain CSS.

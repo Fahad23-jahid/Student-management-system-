@@ -1,10 +1,25 @@
 import TaskItem from "./TaskItem";
-function TaskList({ tasks, completeTask, deleteTask }) {
-  if (tasks.length == 0) {
-    return <p> NO task </p>;
+
+function TaskList({ tasks, completeTask, deleteTask, filter }) {
+  if (tasks.length === 0) {
+    const emptyMessage = filter === "completed"
+      ? ["Nothing completed yet", "Finish a task and it will show up here."]
+      : filter === "active"
+        ? ["All caught up", "There are no tasks left to do."]
+        : ["Your list is clear", "Add a task above to get started."];
+
+    return (
+      <div className="empty-state">
+        <div>
+          <strong>{emptyMessage[0]}</strong>
+          <p>{emptyMessage[1]}</p>
+        </div>
+      </div>
+    );
   }
+
   return (
-    <div>
+    <ul className="task-list">
       {tasks.map((task) => (
         <TaskItem
           key={task.id}
@@ -13,7 +28,8 @@ function TaskList({ tasks, completeTask, deleteTask }) {
           deleteTask={deleteTask}
         />
       ))}
-    </div>
+    </ul>
   );
 }
+
 export default TaskList;
